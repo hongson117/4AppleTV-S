@@ -16,14 +16,14 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.2.0",
-          "buildVersion": "8",
-          "date": "2026-12-16T03:07:02Z",
-          "downloadURL": "https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.0/4AppleTV-S.ipa",
-          "size": 10947956,
+          "version": "1.2.1",
+          "buildVersion": "9",
+          "date": "2026-12-16T08:51:58Z",
+          "downloadURL": "https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.1/4AppleTV-S.ipa",
+          "size": 10952725,
           "minOSVersion": "17.0",
-          "localizedDescription": "4AppleTV-S v1.2.0 (Build 8):\n• 100% Free Community Edition (removed license activation gate while preserving BLA Counter-REA binary hardening), accompanied by 5 non-overlapping Lien Son Optical sponsor banners.\n• Migrated self-renewal entirely to official App Store WireGuard (id1441195209) with a built-in Rust WireGuard loopback reflector at 127.0.0.1:51820 (0 VPS, 1-tap Loopback.conf export).\n• Removed the forced default 4-app combo pack — freely pick and install individual apps from the tvOS App Library.\n• Added PC-free / remote install via a-Shell / a-Shell mini (iOS 27+) plus updated WireGuard-ready USB installers for Windows, macOS (Universal), and Linux (x86_64).",
-          "sha256": "281d89b44e6c4e74614111aa9afc1ed73f19194ce1c9f1c8372342c6700e48c1"
+          "localizedDescription": "4AppleTV-S v1.2.1 (Build 9):\n• Daily 24-hour automatic renewal for both Apple TV apps and 4AppleTV-S itself on iPhone (BGTaskScheduler + Shortcuts + automatic foreground catch-up whenever WireGuard Loopback is active).\n• Synchronously wakes the built-in 127.0.0.1:51820 WireGuard loopback reflector before probing 10.7.0.1 for reliable background renewal (0 VPS, 1-tap Loopback.conf export).\n• 100% Free Community Edition (no license key required, BLA v3.3.0 Counter-REA preserved), 5 non-overlapping Lien Son Optical sponsor banners, individual Library selection (no forced 4-app combo).\n• PC-free install via a-Shell / a-Shell mini (iOS 27+) plus WireGuard-ready USB installers for Windows, macOS (Universal), and Linux (x86_64).",
+          "sha256": "a3c0311c14bf16911c0a42cbe7a3f57edfe0fc9d39c28cd307f79e2836940322"
         }
       ],
       "appPermissions": {
