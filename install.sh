@@ -9,9 +9,9 @@
 set -eu
 
 REPO="hongson117/4AppleTV-S"
-TAG="v1.1.4"
-SHA256="fe8bb417a86869896f69d0bc8694e099956601818cebd9f3e83b308b4be93caa"
-SIZE=12012024
+TAG="v1.2.0"
+SHA256="770028959e20804a8b34a4e83ee9bd7142aa6ea20da5dc1d1130441e4c6f37a7"
+SIZE=12077624
 UNSET_MARKER="UNSET_""SHA256"
 
 SOURCES="https://github.com/$REPO/releases/download/$TAG/tvs-boot-aarch64

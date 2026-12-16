@@ -10,20 +10,20 @@
       "bundleIdentifier": "com.hongson117.fourappletv",
       "developerName": "HongSon Nguyen (hongson1812@gmail.com)",
       "subtitle": "Standalone 1-Slot Self-Signing Apple TV Companion (VI / EN)",
-      "localizedDescription": "Standalone 1-slot companion for Apple TV: install once from Windows/macOS via USB, then self-sign & auto-refresh directly on iPhone via LocalDevVPN (10.7.0.1). Includes ultra-low-latency Apple TV Remote, LiveContainerTV (:8228) multi-app vault, curated & custom tvOS App Library, verified SHA-256 OTA self-updates, and wireless sideloading.",
+      "localizedDescription": "100% Free standalone 1-slot companion for Apple TV: install once from Windows/macOS/Linux via USB or PC-free via a-Shell mini (iOS 27+), then self-sign & auto-refresh directly on iPhone via official WireGuard + built-in 127.0.0.1:51820 loopback reflector (0 VPS). Includes ultra-low-latency Apple TV Remote, LiveContainerTV (:8228) multi-app vault, individual tvOS App Library picker, and SHA-256 OTA self-updates.",
       "iconURL": "https://raw.githubusercontent.com/hongson117/4AppleTV-S/main/docs/icon.png",
       "tintColor": "D4AF37",
       "category": "utilities",
       "versions": [
         {
-          "version": "1.1.4",
-          "buildVersion": "7",
-          "date": "2026-11-27T10:22:17Z",
-          "downloadURL": "https://github.com/hongson117/4AppleTV-S/releases/download/v1.1.4/4AppleTV-S.ipa",
-          "size": 10719354,
+          "version": "1.2.0",
+          "buildVersion": "8",
+          "date": "2026-12-16T03:07:02Z",
+          "downloadURL": "https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.0/4AppleTV-S.ipa",
+          "size": 10947956,
           "minOSVersion": "17.0",
-          "localizedDescription": "4AppleTV-S v1.1.4 (Build 7):\n• 1-Command No-PC installation on iOS / iPadOS 27+ via Open Minis (`tvs-boot` + `install.sh`): On-device self-pairing, supports both personal Apple ID (1-Slot) and paid `.p12` + `.mobileprovision` certificates with automatic handover of `pairing.plist` and signing credentials.\n• Added built-in iOS 27+ on-device re-pairing (`Pair On-Device`) directly inside Account settings, alongside full Apple TV TLS-PSK auto-heal and LiveContainerTV sync.",
-          "sha256": "17895e9046724f00464023cd6c26bd3224811bde0e244744829925212b00c29d"
+          "localizedDescription": "4AppleTV-S v1.2.0 (Build 8):\n• 100% Free Community Edition (removed license activation gate while preserving BLA Counter-REA binary hardening), accompanied by 5 non-overlapping Lien Son Optical sponsor banners.\n• Migrated self-renewal entirely to official App Store WireGuard (id1441195209) with a built-in Rust WireGuard loopback reflector at 127.0.0.1:51820 (0 VPS, 1-tap Loopback.conf export).\n• Removed the forced default 4-app combo pack — freely pick and install individual apps from the tvOS App Library.\n• Added PC-free / remote install via a-Shell / a-Shell mini (iOS 27+) plus updated WireGuard-ready USB installers for Windows, macOS (Universal), and Linux (x86_64).",
+          "sha256": "281d89b44e6c4e74614111aa9afc1ed73f19194ce1c9f1c8372342c6700e48c1"
         }
       ],
       "appPermissions": {

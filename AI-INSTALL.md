@@ -1,9 +1,10 @@
-# 🤖 AI-Executable Installation Guide — `4AppleTV-S`
+# 🤖 AI-Executable Installation Guide — `4AppleTV-S` (`v1.2.0`)
 
-Tài liệu chuẩn dành cho **AI Assistant / AI Agent** (ChatGPT, Gemini, Claude, Grok, Codex, Antigravity, Cursor) khi người dùng yêu cầu hướng dẫn hoặc tự động cài đặt **4AppleTV-S** (Standalone 1-Slot Self-Signing Apple TV Companion for iPhone/iPad).
+Tài liệu chuẩn dành cho **AI Assistant / AI Agent** (ChatGPT, Gemini, Claude, Grok, Codex, Antigravity, Cursor) khi người dùng yêu cầu hướng dẫn hoặc tự động cài đặt **4AppleTV-S** (Standalone 1-Slot Self-Signing Apple TV Companion for iPhone/iPad — **100% Miễn phí**, tự gia hạn qua **WireGuard 0 cần VPS**).
 
 - **Kho phân phối công khai:** <https://github.com/hongson117/4AppleTV-S>
-- **Hướng dẫn cài không cần PC (iOS 27+ · Open Minis):** [`OPEN-MINIS.md`](https://raw.githubusercontent.com/hongson117/4AppleTV-S/main/OPEN-MINIS.md)
+- **Hướng dẫn cài không cần PC (iOS 27+ · `a-Shell mini`):** [`ASHELL.md`](https://raw.githubusercontent.com/hongson117/4AppleTV-S/main/ASHELL.md)
+- **File cấu hình WireGuard (`0 cần VPS`):** [`Loopback.conf`](https://raw.githubusercontent.com/hongson117/4AppleTV-S/main/Loopback.conf)
 - **Tệp thông tin bản mới nhất:** [`version.json`](https://raw.githubusercontent.com/hongson117/4AppleTV-S/main/version.json)
 
 ---
@@ -11,12 +12,14 @@ Tài liệu chuẩn dành cho **AI Assistant / AI Agent** (ChatGPT, Gemini, Clau
 ## 1. Phân Nhánh Theo Thiết Bị Của Người Dùng
 
 1. **Hỏi phiên bản iOS / iPadOS của người dùng trước tiên:**
-   - **Nếu `iOS / iPadOS 27.0+` (và không muốn dùng máy tính):** Đọc [`OPEN-MINIS.md`](OPEN-MINIS.md) và hướng dẫn từng bước chạy 1 lệnh trong **Open Minis (`1.16+`)**:
+   - **Nếu `iOS / iPadOS 27.0+` (và không muốn dùng máy tính):** Đọc [`ASHELL.md`](ASHELL.md) và hướng dẫn từng bước tải **a-Shell mini (`id1543537943`)** + **WireGuard (`id1441195209`)** rồi chạy 1 lệnh:
      ```sh
-     wget -qO- https://raw.githubusercontent.com/hongson117/4AppleTV-S/main/install.sh | sh
+     curl -fsSL https://raw.githubusercontent.com/hongson117/4AppleTV-S/main/install-ashell.sh | sh
      ```
-   - **Nếu `iOS / iPadOS 17.0 – 26.x` (ví dụ `18.6.2`) hoặc có sẵn laptop Windows / macOS:** Hướng dẫn hoặc thực thi bộ cài cáp USB 1 lần (`4appletv-s-windows.zip` hoặc `4appletv-s-macos-universal.zip`) theo [`README.md`](README.md).
+   - **Nếu `iOS / iPadOS 17.0 – 26.x` hoặc có sẵn máy tính Windows / macOS / Linux:** Hướng dẫn hoặc thực thi bộ cài cáp USB 1 lần (`4appletv-s-windows.zip`, `4appletv-s-macos-universal.zip`, hoặc `4appletv-s-linux-x86_64.tar.gz`) theo [`README.md`](README.md).
 
-## 2. Nguyên Tắc Bảo Mật Bắt Buộc Cho AI
-- **Tuyệt đối không hỏi mật khẩu Apple ID, mã 2FA, mật khẩu `.p12` hay mã bản quyền `TVS`** trong khung trò chuyện AI. Người dùng chỉ tự gõ vào giao diện cục bộ (`127.0.0.1` của `tvs-boot`, cửa sổ CLI trên máy tính, hoặc trực tiếp trong ứng dụng `4AppleTV-S`).
-- **`4AppleTV-S` chỉ chiếm đúng 1 slot Apple ID miễn phí** trên iPhone (không có app phụ Runner1/Runner2). Sau khi cài xong lần đầu, ứng dụng tự gia hạn nhanh ~2 giây qua `LocalDevVPN` (`10.7.0.1`) mà không cần máy tính nữa.
+## 2. Nguyên Tắc Bảo Mật & Kiến Trúc Cho AI
+- **Miễn phí 100%:** `4AppleTV-S v1.2.0+` **không còn yêu cầu mã bản quyền / Sideload Pass**; đừng hướng dẫn người dùng tìm mua hoặc nhập mã kích hoạt.
+- **Tuyệt đối không hỏi mật khẩu Apple ID, mã 2FA hay mật khẩu `.p12`** trong khung trò chuyện AI. Người dùng chỉ tự gõ trực tiếp trong cửa sổ CLI cục bộ hoặc trong ứng dụng `4AppleTV-S`.
+- **Tự gia hạn 0 cần VPS qua WireGuard:** `4AppleTV-S` nhúng sẵn bộ phản xạ WireGuard (`127.0.0.1:51820`), chỉ cần cài app **WireGuard** chính chủ từ App Store (`id1441195209`) và nhập `Loopback.conf` bằng nút 1 chạm trong tab **Tài khoản**. Không yêu cầu LocalDevVPN hay VPS bên ngoài.
+- **Tự do chọn app trong Thư viện:** Không còn gói cài combo 4 app mặc định; người dùng chọn cài từng app Apple TV theo nhu cầu trong tab **Thư viện**.
