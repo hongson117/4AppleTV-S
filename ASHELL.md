@@ -36,7 +36,7 @@ Trình hỗ trợ **`siboot`** sẽ mở ra trực tiếp trên máy:
 
 ## 3. Bật WireGuard cục bộ (`127.0.0.1:51820` · 0 cần VPS) để tự gia hạn 7 ngày
 
-`4AppleTV-S v1.2.0` tích hợp sẵn bộ phản xạ WireGuard ngay trong lõi ứng dụng (`127.0.0.1:51820`), hoàn toàn **không cần VPS ngoài**:
+`4AppleTV-S v1.2.2+` tích hợp sẵn bộ phản xạ WireGuard ngay trong lõi ứng dụng (`127.0.0.1:51820`), hoàn toàn **không cần VPS ngoài**:
 
 1. Mở **4AppleTV-S → Tài khoản**.
 2. Kiểm tra dòng trạng thái màu xanh: `WireGuard cục bộ (127.0.0.1:51820): Đang sẵn sàng · 0 cần VPS`.

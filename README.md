@@ -5,39 +5,56 @@
 <h1 align="center">4AppleTV-S</h1>
 
 <p align="center">
-  <strong>Standalone 1-Slot Self-Signing Apple TV Companion & Sideloader for iPhone / iPad — 100% Free Community Edition</strong><br/>
-  Phiên bản Vàng Kim miễn phí 100% — Cài không cần máy tính qua <strong>a-Shell / a-Shell mini</strong> (iOS 27+) hoặc cài 1 lần qua cáp USB (<strong>Windows / macOS Universal / Linux x86_64</strong>), tự gia hạn 7 ngày ngay trên iPhone qua <strong>WireGuard chính chủ (0 cần VPS)</strong>, chỉ chiếm đúng 1 slot Apple ID miễn phí.
+  <strong>Standalone 1-Slot Self-Signing Apple TV Companion & Sideloader for iPhone / iPad — 100% Free Community Edition (Thay thế chính thức cho 4AppleTV Lite)</strong><br/>
+  Phiên bản Vàng Kim miễn phí 100%, chính thức thay thế hoàn toàn <code>4AppleTV Lite</code> — Cài không cần máy tính qua <strong>a-Shell / a-Shell mini</strong> (iOS 27+) hoặc cài 1 lần qua cáp USB (<strong>Windows / macOS Universal / Linux x86_64</strong>), tự ký lại mỗi ngày ngay trên iPhone qua <strong>WireGuard chính chủ (0 cần VPS)</strong>, chỉ chiếm đúng 1 slot Apple ID miễn phí.
 </p>
+
+<p align="center">
+  <a href="https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.2/4AppleTV-S.ipa">
+    <img src="https://img.shields.io/badge/Tải_Ngay-4AppleTV--S_v1.2.2-D4AF37?style=for-the-badge&logo=apple&logoColor=black" alt="Tải 4AppleTV-S v1.2.2" />
+  </a>
+  <a href="https://apphay.online/du-an/4appletv-s/">
+    <img src="https://img.shields.io/badge/Hướng_Dẫn_Chi_Tiết-App_Hay-145740?style=for-the-badge" alt="Trang dự án 4AppleTV-S trên App Hay" />
+  </a>
+  <a href="https://raw.githubusercontent.com/hongson117/4AppleTV-S/main/source.json">
+    <img src="https://img.shields.io/badge/AltStore_%2F_SideStore-source.json-10B981?style=for-the-badge" alt="source.json" />
+  </a>
+</p>
+
+> [!NOTE]
+> **Chính thức thay thế `4AppleTV Lite`:** Kể từ bản **Miễn phí 100%**, `4AppleTV-S` thay thế hoàn toàn `4AppleTV Lite` (nhánh `lite` đã ngừng duy trì). Người dùng không còn phải cài lại app qua Sideloadly mỗi 7 ngày mà có thể tự gia hạn định kỳ ngay trên iPhone qua WireGuard cục bộ (`0 cần VPS`), dùng trọn bộ Remote, Chụp màn hình 4K/1080p không dây, `LiveContainerTV` và Thư viện ứng dụng tvOS.
 
 ---
 
-## 📦 Tải xuống chính thức / Official Downloads (`v1.2.1` Build `9`)
+## 📦 Tải xuống chính thức / Official Downloads (`v1.2.2` Build `10`)
 
-![4AppleTV-S v1.2.1 Banner](docs/v1.2.1-banner.jpg)
+![4AppleTV-S v1.2.2 Banner](docs/v1.2.2-banner.jpg)
 
 > Kho công khai này phân phối đầy đủ file cài đặt nhị phân (`.ipa`, cấu hình `Loopback.conf` cho WireGuard, script cài từ xa `install-ashell.sh`, bộ cài USB **Windows / macOS Universal / Linux x86_64**), tài liệu hướng dẫn và manifest kiểm tra cập nhật (`version.json`, `source.json`, `SHA256SUMS.txt`). Bản nhị phân được bảo vệ bằng **BLA v3.3.0 Counter-REA**; mã nguồn riêng tư được giữ bảo mật.
 
 | Gói tải về / Package | Hệ điều hành / Mục đích | SHA-256 |
 |---|---|---|
-| [`4AppleTV-S.ipa`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.1/4AppleTV-S.ipa) | iOS / iPadOS 17.0+ & 27.0+ | `a3c0311c14bf16911c0a42cbe7a3f57edfe0fc9d39c28cd307f79e2836940322` |
-| [`Loopback.conf`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.1/Loopback.conf) | Cấu hình **WireGuard chính chủ** (`127.0.0.1:51820` · 0 cần VPS) | `c6b5c62f11475d9f4a5e1c2e854bbd27e7e87dd2822d1ff13034440ac345b574` |
+| [`4AppleTV-S.ipa`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.2/4AppleTV-S.ipa) | iOS / iPadOS 17.0+ & 27.0+ (`10.96 MB`) | `c63527de1af3ce79e36140332ba83a7252ec211f8abcb7edb1243387248d33be` |
+| [`Loopback.conf`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.2/Loopback.conf) | Cấu hình **WireGuard chính chủ** (`127.0.0.1:51820` · 0 cần VPS) | `c6b5c62f11475d9f4a5e1c2e854bbd27e7e87dd2822d1ff13034440ac345b574` |
 | [**`install-ashell.sh` · Hướng dẫn `ASHELL.md`**](ASHELL.md) | Cài không cần PC qua **a-Shell / a-Shell mini** (`iOS / iPadOS 27.0+`) | `2ea533ed3feda50b4aed597abbd6a98299698a29684fb4417136af9b80ea592e` |
-| [`4appletv-s-windows.zip`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.1/4appletv-s-windows.zip) | **Windows 10/11 (x64)** — kèm sẵn `Loopback.conf` | `905b837ac61d12856d72f0de1ae3b94d6067703a50198d7d692a367fb46c7ce7` |
-| [`4appletv-s-macos-universal.zip`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.1/4appletv-s-macos-universal.zip) | **macOS 11+ (Apple Silicon & Intel Universal)** — kèm sẵn `Loopback.conf` | `bee69ceb1986f409c735018091b2db298386ab16a3faa289ec8a0c4088e9ae1b` |
-| [`4appletv-s-linux-x86_64.tar.gz`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.1/4appletv-s-linux-x86_64.tar.gz) | **Linux (`x86_64`, Ubuntu/Debian/Arch/Fedora)** — kèm sẵn `Loopback.conf` | `63511701acc728f0f8fda9739722e8627c832081926e7e4d044ac26cfccc4f94` |
+| [`4appletv-s-windows.zip`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.2/4appletv-s-windows.zip) | **Windows 10/11 (x64)** — kèm sẵn `Loopback.conf` (`14.97 MB`) | `9dca066d36d8ef1a4dbec5ac0abd3854416e3ce44b4e097b0d0b3e26da8e213e` |
+| [`4appletv-s-macos-universal.zip`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.2/4appletv-s-macos-universal.zip) | **macOS 11+ (Apple Silicon & Intel Universal)** — kèm sẵn `Loopback.conf` (`18.31 MB`) | `227c846d0edb0ea62bc25f3c71499450251b3b4658430a8aff8072978a95fa42` |
+| [`4appletv-s-linux-x86_64.tar.gz`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.2/4appletv-s-linux-x86_64.tar.gz) | **Linux (`x86_64`, Ubuntu/Debian/Arch/Fedora)** — kèm sẵn `Loopback.conf` (`14.96 MB`) | `076d5b091cafa353bb064e46d5989fb026564b02167b0b2e544df5c2d97fd93c` |
 
-- **Release page:** [v1.2.1](https://github.com/hongson117/4AppleTV-S/releases/tag/v1.2.1)
+- **Release page:** [v1.2.2 (Build 10)](https://github.com/hongson117/4AppleTV-S/releases/tag/v1.2.2)
+- **Trang hướng dẫn & tổng quan trên App Hay:** [apphay.online/du-an/4appletv-s/](https://apphay.online/du-an/4appletv-s/)
 - **Hướng dẫn cài không cần PC (`a-Shell mini`):** [`ASHELL.md`](ASHELL.md) · [`AI-INSTALL.md`](AI-INSTALL.md)
 - **AltStore / Feather / SideStore Source (`source.json`):** `https://raw.githubusercontent.com/hongson117/4AppleTV-S/main/source.json`
 - **OTA Version Manifest (`version.json`):** `https://raw.githubusercontent.com/hongson117/4AppleTV-S/main/version.json`
+- **Bảng kiểm tra toàn vẹn (`SHA256SUMS.txt`):** [`SHA256SUMS.txt`](SHA256SUMS.txt)
 
-### ✨ Điểm mới trong `v1.2.1` (Build `9`)
-- **Tự động ký lại mỗi ngày (chu kỳ 24 giờ) cho cả app Apple TV lẫn chính `4AppleTV-S` trên iPhone:** Kết hợp `BGProcessingTask` + `BGAppRefreshTask` + Apple Shortcuts + **tự động làm mới bù ngay khi mở app** (khi WireGuard `Loopback` đang bật). Tự đồng bộ đánh thức bộ phản xạ WireGuard cục bộ `127.0.0.1:51820` trước khi kiểm tra `10.7.0.1` giúp chạy nền ổn định, không cần VPS.
-- **Miễn phí 100% — Không cần mã kích hoạt:** Gỡ bỏ hoàn toàn lớp khóa bản quyền (`Sideload Pass`), mở dùng tự do mọi tính năng điều khiển Apple TV, chụp màn hình 4K/1080p không dây, sideload tvOS & `LiveContainerTV`, kèm 5 banner tài trợ **Liên Sơn Optical** chèn gọn ở cuối từng màn hình cuộn (tuyệt đối không che bất kỳ nút bấm nào). Giữ nguyên lớp bảo vệ chống dịch ngược **BLA v3.3.0 Counter-REA**.
-- **Chuyển toàn bộ tự gia hạn sang WireGuard chính chủ (0 cần VPS):** Tích hợp sẵn bộ phản xạ WireGuard cục bộ (`127.0.0.1:51820`) ngay trong lõi Rust của `4AppleTV-S` — tương thích 100% với app [**WireGuard chính chủ trên App Store (`id1441195209`)**](https://apps.apple.com/app/id1441195209). Bấm 1 chạm trong app để xuất `Loopback.conf` vào WireGuard và bật đường hầm loopback `10.7.0.1` mà không cần LocalDevVPN hay máy chủ VPS bên ngoài.
-- **Bỏ mặc định gói combo 4 app:** Người dùng tự do duyệt và chọn cài lẻ từng ứng dụng Apple TV mình thích trong tab **Thư viện** (Kodi, Orivio, Nuvio, Stremio, LiveContainerTV, v.v.).
-- **Cài từ xa không cần máy tính qua `a-Shell` / `a-Shell mini` (`iOS / iPadOS 27+`):** Thay thế cho Open Minis đã bị Apple gỡ khỏi App Store, hỗ trợ chạy 1 lệnh `curl` qua `siboot` để cài thẳng `4AppleTV-S.ipa` trực tiếp trên iPhone/iPad.
-- **Đầy đủ bộ cài USB 1 lần cho cả 3 hệ điều hành:** Bổ sung bộ cài Linux (`x86_64`) song song với Windows (x64) và macOS (Universal), tất cả đều đóng gói sẵn `Loopback.conf` + kiểm tra toàn vẹn `SHA256SUMS.txt`.
+### ✨ Điểm mới trong `v1.2.2` (Build `10`)
+- **Bảo chứng gia hạn 7 ngày (đồng bộ từ Dopamine-S `v3.0.13-s17`):** Luôn gắn đầy đủ App Group (`ensure_app_group` + `assign_app_group`) kể cả khi App ID đã bật cờ `APG3427HIY`, đối chiếu chặt toàn bộ `Entitlements` + `ProvisionedDevices` trước khi cài đè qua `misagent`. Khi `embedded.mobileprovision` gốc còn `≤ 3 ngày`, tự động chuyển sang ký lại đầy đủ + `installation_proxy` Upgrade để làm mới trực tiếp `embedded.mobileprovision` về tròn **7 ngày**.
+- **Sửa lỗi WireGuard cục bộ `127.0.0.1:51820` rớt kết nối khi chạy nền (`BGAppRefresh` / `BGProcessing`):** Rebind đồng bộ socket UDP `127.0.0.1:51820` (`ensure_bound_fresh` kèm `bind_generation`, `wait_rebind(450ms)`) trước mỗi lần kết nối `10.7.0.1`, và tự thử lại tối đa 4 lần qua `utun*` để đợi WireGuard hoàn tất bắt tay Noise mới.
+- **Miễn phí 100% — Thay thế hoàn toàn `4AppleTV Lite`:** Gỡ bỏ hoàn toàn lớp khóa bản quyền (`Sideload Pass`), mở dùng tự do mọi tính năng điều khiển Apple TV (D-Pad/Touchpad/Bàn phím Tiếng Việt), chụp màn hình 4K/1080p không dây, sideload tvOS & `LiveContainerTV`, kèm 5 banner tài trợ **Liên Sơn Optical** chèn gọn ở cuối từng màn hình cuộn (không che bất kỳ nút bấm nào). Giữ nguyên lớp bảo vệ chống dịch ngược **BLA v3.3.0 Counter-REA**.
+- **Tự ký lại mỗi ngày (24h) qua WireGuard chính chủ (0 cần VPS):** Tích hợp sẵn bộ phản xạ WireGuard cục bộ (`127.0.0.1:51820`) trong lõi Rust — tương thích 100% với app [**WireGuard chính chủ trên App Store (`id1441195209`)**](https://apps.apple.com/app/id1441195209), tự làm mới nền và làm mới bù khi mở app.
+- **Tự do chọn cài lẻ từng app trong Thư viện:** Bỏ mặc định gói combo 4 app — người dùng chọn riêng từng ứng dụng Apple TV mình cần (*Kodi, Orivio, Nuvio, Stremio, LiveContainerTV* hoặc file `.ipa` / `.deb`).
+- **Hỗ trợ cả cài không cần PC (`a-Shell mini` trên `iOS 27+`) lẫn bộ cài USB 1 lần đầy đủ 3 hệ điều hành (Windows x64, macOS Universal, Linux `x86_64`).**
 
 ---
 
@@ -64,9 +81,9 @@
 ## 💻 Phương Thức 2: Cài 1 Lần Qua Cáp USB Từ Windows / macOS / Linux (`Mọi bản iOS 17.0+ & 27.0+`)
 
 ### Bước 1 — Cài từ máy tính qua cáp USB (chỉ làm 1 lần)
-- **Windows 10/11 (`x64`):** Tải [`4appletv-s-windows.zip`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.1/4appletv-s-windows.zip), giải nén toàn bộ thư mục, cài **Apple Devices** hoặc **iTunes**, cắm iPhone qua USB (Tin cậy máy tính), rồi chạy **`Cai-4AppleTV-S.bat`**.
-- **macOS 11+ (`Apple Silicon & Intel`):** Tải [`4appletv-s-macos-universal.zip`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.1/4appletv-s-macos-universal.zip), giải nén, cắm iPhone vào Finder & chọn **Trust**, rồi mở **`Cai-4AppleTV-S.command`**.
-- **Linux (`x86_64`):** Tải [`4appletv-s-linux-x86_64.tar.gz`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.1/4appletv-s-linux-x86_64.tar.gz), đảm bảo dịch vụ `usbmuxd` đang chạy (`sudo apt install usbmuxd libimobiledevice-utils`), giải nén và chạy:
+- **Windows 10/11 (`x64`):** Tải [`4appletv-s-windows.zip`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.2/4appletv-s-windows.zip), giải nén toàn bộ thư mục, cài **Apple Devices** hoặc **iTunes**, cắm iPhone qua USB (Tin cậy máy tính), rồi chạy **`Cai-4AppleTV-S.bat`**.
+- **macOS 11+ (`Apple Silicon & Intel`):** Tải [`4appletv-s-macos-universal.zip`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.2/4appletv-s-macos-universal.zip), giải nén, cắm iPhone vào Finder & chọn **Trust**, rồi mở **`Cai-4AppleTV-S.command`**.
+- **Linux (`x86_64`):** Tải [`4appletv-s-linux-x86_64.tar.gz`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.2/4appletv-s-linux-x86_64.tar.gz), đảm bảo dịch vụ `usbmuxd` đang chạy (`sudo apt install usbmuxd libimobiledevice-utils`), giải nén và chạy:
   ```bash
   tar -xzf 4appletv-s-linux-x86_64.tar.gz
   cd 4AppleTV-S-Linux
@@ -81,7 +98,7 @@ Công cụ sẽ tự động ký `4AppleTV-S.ipa` bằng Apple ID của bạn, c
 3. Mở **4AppleTV-S**:
    - Đăng nhập đúng Apple ID vừa dùng ở Bước 1 trong tab **Tài khoản / Account**.
    - Bấm **Thiết lập WireGuard (0 cần VPS) → Xuất `Loopback.conf` vào WireGuard** (hoặc nhập file `Loopback.conf` đi kèm trong gói tải về vào app WireGuard).
-   - Bật tunnel `Loopback` trong **WireGuard** bất cứ khi nào muốn app tự gia hạn nhanh ~2 giây qua `misagent` (`10.7.0.1`) hoặc tự cập nhật OTA ngay trong app mà không cần cắm máy tính nữa. *(Lưu ý: nếu máy có cài SideStore đang chạy ngầm chiếm cổng `51820`, hãy vuốt đóng SideStore trước).*
+   - Bật tunnel `Loopback` trong **WireGuard** bất cứ khi nào muốn app tự gia hạn nhanh ~2 giây qua `misagent` (`10.7.0.1`), tự động ký lại đầy đủ khi `embedded.mobileprovision ≤ 3 ngày`, hoặc tự cập nhật OTA ngay trong app mà không cần cắm máy tính nữa. *(Lưu ý: nếu máy có cài SideStore đang chạy ngầm chiếm cổng `51820`, hãy vuốt đóng SideStore trước).*
 
 ---
 
@@ -91,5 +108,5 @@ Công cụ sẽ tự động ký `4AppleTV-S.ipa` bằng Apple ID của bạn, c
    ```sh
    curl -fsSL https://raw.githubusercontent.com/hongson117/4AppleTV-S/main/install-ashell.sh | sh
    ```
-2. **One-Time USB Setup (`iOS 17.0+`):** Download [`4appletv-s-windows.zip`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.1/4appletv-s-windows.zip) (Windows), [`4appletv-s-macos-universal.zip`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.1/4appletv-s-macos-universal.zip) (macOS Universal), or [`4appletv-s-linux-x86_64.tar.gz`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.1/4appletv-s-linux-x86_64.tar.gz) (Linux `x86_64`), extract completely, connect your iPhone over USB, trust the computer, and run the launcher script.
-3. **Zero-VPS WireGuard Self-Refresh:** Sign in with the same Apple ID in **4AppleTV-S → Account**, tap **Export `Loopback.conf` to WireGuard**, toggle the `Loopback` tunnel ON in official WireGuard (connecting to the built-in Rust reflector at `127.0.0.1:51820`), and enjoy 100% free Apple TV control, individual tvOS app sideloading, and SHA-256 verified OTA self-updates.
+2. **One-Time USB Setup (`iOS 17.0+`):** Download [`4appletv-s-windows.zip`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.2/4appletv-s-windows.zip) (Windows), [`4appletv-s-macos-universal.zip`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.2/4appletv-s-macos-universal.zip) (macOS Universal), or [`4appletv-s-linux-x86_64.tar.gz`](https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.2/4appletv-s-linux-x86_64.tar.gz) (Linux `x86_64`), extract completely, connect your iPhone over USB, trust the computer, and run the launcher script.
+3. **Zero-VPS WireGuard Self-Refresh:** Sign in with the same Apple ID in **4AppleTV-S → Account**, tap **Export `Loopback.conf` to WireGuard**, toggle the `Loopback` tunnel ON in official WireGuard (connecting to the built-in Rust reflector at `127.0.0.1:51820`), and enjoy 100% free Apple TV control, individual tvOS app sideloading, `LiveContainerTV` management, preventive 7-day expiry hardening, and SHA-256 verified OTA self-updates. *(4AppleTV-S officially replaces the retired 4AppleTV Lite edition.)*
