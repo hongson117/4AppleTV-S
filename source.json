@@ -16,14 +16,14 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.2.1",
-          "buildVersion": "9",
-          "date": "2026-12-16T08:51:58Z",
-          "downloadURL": "https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.1/4AppleTV-S.ipa",
-          "size": 10952725,
+          "version": "1.2.2",
+          "buildVersion": "10",
+          "date": "2026-12-18T06:52:08Z",
+          "downloadURL": "https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.2/4AppleTV-S.ipa",
+          "size": 10958030,
           "minOSVersion": "17.0",
-          "localizedDescription": "4AppleTV-S v1.2.1 (Build 9):\n• Daily 24-hour automatic renewal for both Apple TV apps and 4AppleTV-S itself on iPhone (BGTaskScheduler + Shortcuts + automatic foreground catch-up whenever WireGuard Loopback is active).\n• Synchronously wakes the built-in 127.0.0.1:51820 WireGuard loopback reflector before probing 10.7.0.1 for reliable background renewal (0 VPS, 1-tap Loopback.conf export).\n• 100% Free Community Edition (no license key required, BLA v3.3.0 Counter-REA preserved), 5 non-overlapping Lien Son Optical sponsor banners, individual Library selection (no forced 4-app combo).\n• PC-free install via a-Shell / a-Shell mini (iOS 27+) plus WireGuard-ready USB installers for Windows, macOS (Universal), and Linux (x86_64).",
-          "sha256": "a3c0311c14bf16911c0a42cbe7a3f57edfe0fc9d39c28cd307f79e2836940322"
+          "localizedDescription": "4AppleTV-S v1.2.2 (Build 10):\n• Preventive 7-day AMFI expiry hardening (matching Dopamine-S s17): always re-assigns App Group, verifies full Entitlements & UDID superset before misagent install, and automatically upgrades via full re-sign when embedded.mobileprovision has <= 3 days remaining.\n• Upgraded built-in 127.0.0.1:51820 WireGuard reflector with synchronous bind_generation rebind and multi-attempt TCP warmup retries for reliable daily 24h background renewal (0 VPS).\n• 100% Free Community Edition (BLA v3.3.0 Counter-REA preserved), 5 non-overlapping Lien Son Optical sponsor banners, individual Library selection, a-Shell mini (iOS 27+), and Windows/macOS/Linux USB installers.",
+          "sha256": "c63527de1af3ce79e36140332ba83a7252ec211f8abcb7edb1243387248d33be"
         }
       ],
       "appPermissions": {
