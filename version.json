@@ -1,16 +1,16 @@
 {
-  "version": "1.2.2",
-  "build": 10,
-  "gitCommit": "5da7d88",
-  "releaseTag": "v1.2.2",
+  "version": "1.2.3",
+  "build": 11,
+  "gitCommit": "b797000",
+  "releaseTag": "v1.2.3",
   "assetName": "4AppleTV-S.ipa",
-  "assetSize": 10958030,
-  "releaseDate": "2026-12-18T06:52:08Z",
-  "downloadURL": "https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.2/4AppleTV-S.ipa",
-  "releasePageURL": "https://github.com/hongson117/4AppleTV-S/releases/tag/v1.2.2",
-  "changelog": "4AppleTV-S v1.2.2 (Build 10):\n• Sửa lỗi phòng ngừa hết 7 ngày văng app (đồng bộ với Dopamine-S s17): luôn gắn App Group + đối chiếu đủ Entitlements & UDID trước khi misagent cài đè, và tự động ký lại đầy đủ khi embedded.mobileprovision gốc còn ≤ 3 ngày.\n• Nâng cấp lõi WireGuard cục bộ 127.0.0.1:51820 (rebind đồng bộ theo bind_generation + retry kết nối khi tỉnh nền) giúp tự gia hạn hàng ngày (24h) ổn định tuyệt đối, 0 cần VPS.\n• Miễn phí 100% (không cần mã bản quyền, giữ nguyên bảo vệ BLA v3.3.0 Counter-REA), kèm 5 banner Liên Sơn Optical không che nút, bỏ gói combo 4 app và hỗ trợ a-Shell mini + bộ cài Win/macOS/Linux.",
-  "changelogEn": "4AppleTV-S v1.2.2 (Build 10):\n• Preventive 7-day AMFI expiry hardening (matching Dopamine-S s17): always re-assigns App Group, verifies full Entitlements & UDID superset before misagent install, and automatically upgrades via full re-sign when embedded.mobileprovision has <= 3 days remaining.\n• Upgraded built-in 127.0.0.1:51820 WireGuard reflector with synchronous bind_generation rebind and multi-attempt TCP warmup retries for reliable daily 24h background renewal (0 VPS).\n• 100% Free Community Edition (BLA v3.3.0 Counter-REA preserved), 5 non-overlapping Lien Son Optical sponsor banners, individual Library selection, a-Shell mini (iOS 27+), and Windows/macOS/Linux USB installers.",
+  "assetSize": 10980146,
+  "releaseDate": "2026-12-24T04:16:25Z",
+  "downloadURL": "https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.3/4AppleTV-S.ipa",
+  "releasePageURL": "https://github.com/hongson117/4AppleTV-S/releases/tag/v1.2.3",
+  "changelog": "4AppleTV-S v1.2.3 (Build 11):\n• Sửa lỗi phòng ngừa hết 7 ngày văng app (đồng bộ với Dopamine-S s17): luôn gắn App Group + đối chiếu đủ Entitlements & UDID trước khi misagent cài đè, và tự động ký lại đầy đủ khi embedded.mobileprovision gốc còn ≤ 3 ngày.\n• Nâng cấp lõi WireGuard cục bộ 127.0.0.1:51820 (rebind đồng bộ theo bind_generation + retry kết nối khi tỉnh nền) giúp tự gia hạn hàng ngày (24h) ổn định tuyệt đối, 0 cần VPS.\n• Miễn phí 100% (không cần mã bản quyền, giữ nguyên bảo vệ BLA v3.3.0 Counter-REA), kèm 5 banner Liên Sơn Optical không che nút, bỏ gói combo 4 app và hỗ trợ a-Shell mini + bộ cài Win/macOS/Linux.",
+  "changelogEn": "4AppleTV-S v1.2.3 (Build 11):\n• Preventive 7-day AMFI expiry hardening (matching Dopamine-S s17): always re-assigns App Group, verifies full Entitlements & UDID superset before misagent install, and automatically upgrades via full re-sign when embedded.mobileprovision has <= 3 days remaining.\n• Upgraded built-in 127.0.0.1:51820 WireGuard reflector with synchronous bind_generation rebind and multi-attempt TCP warmup retries for reliable daily 24h background renewal (0 VPS).\n• 100% Free Community Edition (BLA v3.3.0 Counter-REA preserved), 5 non-overlapping Lien Son Optical sponsor banners, individual Library selection, a-Shell mini (iOS 27+), and Windows/macOS/Linux USB installers.",
   "mandatory": false,
   "prerelease": false,
-  "sha256": "c63527de1af3ce79e36140332ba83a7252ec211f8abcb7edb1243387248d33be"
+  "sha256": "2955b6829f6167616a462aa79f299b0c896aba2886e877e221f843e56ee6178d"
 }
