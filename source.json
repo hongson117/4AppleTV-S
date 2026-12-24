@@ -16,14 +16,14 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.2.3",
-          "buildVersion": "11",
-          "date": "2026-12-24T04:16:25Z",
-          "downloadURL": "https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.3/4AppleTV-S.ipa",
-          "size": 10980146,
+          "version": "1.2.4",
+          "buildVersion": "12",
+          "date": "2026-12-24T07:54:53Z",
+          "downloadURL": "https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.4/4AppleTV-S.ipa",
+          "size": 10985235,
           "minOSVersion": "17.0",
-          "localizedDescription": "4AppleTV-S v1.2.3 (Build 11):\n• Preventive 7-day AMFI expiry hardening (matching Dopamine-S s17): always re-assigns App Group, verifies full Entitlements & UDID superset before misagent install, and automatically upgrades via full re-sign when embedded.mobileprovision has <= 3 days remaining.\n• Upgraded built-in 127.0.0.1:51820 WireGuard reflector with synchronous bind_generation rebind and multi-attempt TCP warmup retries for reliable daily 24h background renewal (0 VPS).\n• 100% Free Community Edition (BLA v3.3.0 Counter-REA preserved), 5 non-overlapping Lien Son Optical sponsor banners, individual Library selection, a-Shell mini (iOS 27+), and Windows/macOS/Linux USB installers.",
-          "sha256": "2955b6829f6167616a462aa79f299b0c896aba2886e877e221f843e56ee6178d"
+          "localizedDescription": "4AppleTV-S v1.2.4 (Build 12):\n• Preventive 7-day AMFI expiry hardening (matching Dopamine-S s17): always re-assigns App Group, verifies full Entitlements & UDID superset before misagent install, and automatically upgrades via full re-sign when embedded.mobileprovision has <= 3 days remaining.\n• Upgraded built-in 127.0.0.1:51820 WireGuard reflector with synchronous bind_generation rebind and multi-attempt TCP warmup retries for reliable daily 24h background renewal (0 VPS).\n• 100% Free Community Edition (BLA v3.3.0 Counter-REA preserved), 5 non-overlapping Lien Son Optical sponsor banners, individual Library selection, a-Shell mini (iOS 27+), and Windows/macOS/Linux USB installers.",
+          "sha256": "3bba33e7130dfe8fa1a821dd001b6adfc9b52342097136b249b4e28a697fb74d"
         }
       ],
       "appPermissions": {
