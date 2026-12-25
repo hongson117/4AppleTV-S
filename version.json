@@ -1,16 +1,16 @@
 {
-  "version": "1.2.5",
-  "build": 13,
-  "gitCommit": "3f50272",
-  "releaseTag": "v1.2.5",
+  "version": "1.2.6",
+  "build": 14,
+  "gitCommit": "13902ad",
+  "releaseTag": "v1.2.6",
   "assetName": "4AppleTV-S.ipa",
-  "assetSize": 10989071,
-  "releaseDate": "2026-12-24T08:41:56Z",
-  "downloadURL": "https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.5/4AppleTV-S.ipa",
-  "releasePageURL": "https://github.com/hongson117/4AppleTV-S/releases/tag/v1.2.5",
-  "changelog": "4AppleTV-S v1.2.5 (Build 13):\n• Sửa lỗi phòng ngừa hết 7 ngày văng app (đồng bộ với Dopamine-S s17): luôn gắn App Group + đối chiếu đủ Entitlements & UDID trước khi misagent cài đè, và tự động ký lại đầy đủ khi embedded.mobileprovision gốc còn ≤ 3 ngày.\n• Nâng cấp lõi WireGuard cục bộ 127.0.0.1:51820 (rebind đồng bộ theo bind_generation + retry kết nối khi tỉnh nền) giúp tự gia hạn hàng ngày (24h) ổn định tuyệt đối, 0 cần VPS.\n• Miễn phí 100% (không cần mã bản quyền, giữ nguyên bảo vệ BLA v3.3.0 Counter-REA), kèm 5 banner Liên Sơn Optical không che nút, bỏ gói combo 4 app và hỗ trợ a-Shell mini + bộ cài Win/macOS/Linux.",
-  "changelogEn": "4AppleTV-S v1.2.5 (Build 13):\n• Preventive 7-day AMFI expiry hardening (matching Dopamine-S s17): always re-assigns App Group, verifies full Entitlements & UDID superset before misagent install, and automatically upgrades via full re-sign when embedded.mobileprovision has <= 3 days remaining.\n• Upgraded built-in 127.0.0.1:51820 WireGuard reflector with synchronous bind_generation rebind and multi-attempt TCP warmup retries for reliable daily 24h background renewal (0 VPS).\n• 100% Free Community Edition (BLA v3.3.0 Counter-REA preserved), 5 non-overlapping Lien Son Optical sponsor banners, individual Library selection, a-Shell mini (iOS 27+), and Windows/macOS/Linux USB installers.",
+  "assetSize": 10971521,
+  "releaseDate": "2026-12-25T03:27:08Z",
+  "downloadURL": "https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.6/4AppleTV-S.ipa",
+  "releasePageURL": "https://github.com/hongson117/4AppleTV-S/releases/tag/v1.2.6",
+  "changelog": "4AppleTV-S v1.2.6 (Build 14):\n• Tự gia hạn 0-VPN & 0-Wi-Fi ổn định tuyệt đối: bổ sung bắt tay Heartbeat Marco/Polo (com.apple.mobile.heartbeat) chống ngắt kết nối AFC trên lo0 (Wi-Fi en0 / 5G + Điểm truy cập cá nhân bridge100), bộ cài USB mặc định xuất file ghép nối Classic Lockdown cho iOS 15–27+.\n• Khắc phục quay vô tận khi dùng 5G + WireGuard (giới hạn 64 cổng/đợt, timeout 1.5s cho pair-verify) và chuyển AutoHotspot sang tùy chọn (mặc định tắt, mở thẳng Cài đặt Điểm truy cập cá nhân không báo lỗi thiếu phím tắt).\n• Miễn phí 100% (giữ nguyên bảo vệ BLA v3.3.0 Counter-REA & 5 banner Liên Sơn Optical), chấp nhận THUHOI/THU HOI/REVOKE khi thu hồi chứng chỉ, hỗ trợ cài USB (Win/macOS/Linux) và cài từ xa qua a-Shell mini / Open Minis.",
+  "changelogEn": "4AppleTV-S v1.2.6 (Build 14):\n• Rock-solid 0-VPN & 0-Wi-Fi self-renewal: adds com.apple.mobile.heartbeat (Marco/Polo) session guard before afcd/installation_proxy over lo0 (Wi-Fi en0 / 5G Personal Hotspot bridge100), and USB installers now default to Classic Lockdown pairing.plist on iOS 15-27+.\n• Fixes 5G + WireGuard spin (FD-safe 64-port scan + 1.5s pair-verify timeout) and makes AutoHotspot Shortcuts opt-in (default OFF with 1-tap Personal Hotspot Settings button so missing Shortcuts never throw errors).\n• 100% Free Community Edition (BLA v3.3.0 Counter-REA & 5 Lien Son Optical banners preserved), whitespace-tolerant THUHOI/REVOKE cert prompt, USB installers (Win/macOS/Linux), and a-Shell mini / Open Minis PC-free bootstrap.",
   "mandatory": false,
   "prerelease": false,
-  "sha256": "0d01565a2562026da75d9bb82f685d4ac865f94384bb670fa3da553c8b5f7719"
+  "sha256": "cf4c7b8ace55d807a3f29e486cdb71f44aea8762fc84c345589f05fd8ec82101"
 }

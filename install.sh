@@ -1,7 +1,7 @@
 #!/bin/sh
 # Cài đặt 4AppleTV-S (1-Slot Tự Gia Hạn) trực tiếp trên iPhone/iPad (iOS 27+) không cần máy tính qua Open Minis.
 #
-# Cách chạy trong Shell Terminal của Open Minis (1.16+) kèm LocalDevVPN:
+# Cách chạy trong Shell Terminal của Open Minis (1.16+) (0-VPN qua Wi-Fi / Điểm truy cập cá nhân, dự phòng WireGuard Loopback.conf):
 #   wget -qO- https://raw.githubusercontent.com/hongson117/4AppleTV-S/main/install.sh | sh
 #
 # Dự phòng qua CDN jsDelivr (nếu mạng chặn raw.githubusercontent.com):
@@ -9,9 +9,9 @@
 set -eu
 
 REPO="hongson117/4AppleTV-S"
-TAG="v1.2.5"
-SHA256="c96fc7659d64d5f348f55c9d25160a0ce782e6d0d84971bf0e6b28669fd1b816"
-SIZE=12077680
+TAG="v1.2.6"
+SHA256="4c3231f1dfa4c971ba7134185983be595c67efbaf6b80824b412bcfb63eafb23"
+SIZE=12012128
 UNSET_MARKER="UNSET_""SHA256"
 
 SOURCES="https://github.com/$REPO/releases/download/$TAG/tvs-boot-aarch64

@@ -16,14 +16,14 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "1.2.5",
-          "buildVersion": "13",
-          "date": "2026-12-24T08:41:56Z",
-          "downloadURL": "https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.5/4AppleTV-S.ipa",
-          "size": 10989071,
+          "version": "1.2.6",
+          "buildVersion": "14",
+          "date": "2026-12-25T03:27:08Z",
+          "downloadURL": "https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.6/4AppleTV-S.ipa",
+          "size": 10971521,
           "minOSVersion": "17.0",
-          "localizedDescription": "4AppleTV-S v1.2.5 (Build 13):\n• Preventive 7-day AMFI expiry hardening (matching Dopamine-S s17): always re-assigns App Group, verifies full Entitlements & UDID superset before misagent install, and automatically upgrades via full re-sign when embedded.mobileprovision has <= 3 days remaining.\n• Upgraded built-in 127.0.0.1:51820 WireGuard reflector with synchronous bind_generation rebind and multi-attempt TCP warmup retries for reliable daily 24h background renewal (0 VPS).\n• 100% Free Community Edition (BLA v3.3.0 Counter-REA preserved), 5 non-overlapping Lien Son Optical sponsor banners, individual Library selection, a-Shell mini (iOS 27+), and Windows/macOS/Linux USB installers.",
-          "sha256": "0d01565a2562026da75d9bb82f685d4ac865f94384bb670fa3da553c8b5f7719"
+          "localizedDescription": "4AppleTV-S v1.2.6 (Build 14):\n• Rock-solid 0-VPN & 0-Wi-Fi self-renewal: adds com.apple.mobile.heartbeat (Marco/Polo) session guard before afcd/installation_proxy over lo0 (Wi-Fi en0 / 5G Personal Hotspot bridge100), and USB installers now default to Classic Lockdown pairing.plist on iOS 15-27+.\n• Fixes 5G + WireGuard spin (FD-safe 64-port scan + 1.5s pair-verify timeout) and makes AutoHotspot Shortcuts opt-in (default OFF with 1-tap Personal Hotspot Settings button so missing Shortcuts never throw errors).\n• 100% Free Community Edition (BLA v3.3.0 Counter-REA & 5 Lien Son Optical banners preserved), whitespace-tolerant THUHOI/REVOKE cert prompt, USB installers (Win/macOS/Linux), and a-Shell mini / Open Minis PC-free bootstrap.",
+          "sha256": "cf4c7b8ace55d807a3f29e486cdb71f44aea8762fc84c345589f05fd8ec82101"
         }
       ],
       "appPermissions": {
