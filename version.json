@@ -1,16 +1,16 @@
 {
-  "version": "1.2.7",
-  "build": 15,
-  "gitCommit": "73b1e4b",
-  "releaseTag": "v1.2.7",
+  "version": "1.2.8",
+  "build": 16,
+  "gitCommit": "d644f84",
+  "releaseTag": "v1.2.8",
   "assetName": "4AppleTV-S.ipa",
-  "assetSize": 10973492,
-  "releaseDate": "2026-12-28T00:48:38Z",
-  "downloadURL": "https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.7/4AppleTV-S.ipa",
-  "releasePageURL": "https://github.com/hongson117/4AppleTV-S/releases/tag/v1.2.7",
-  "changelog": "4AppleTV-S v1.2.7 (Build 15):\n• Vá khẩn cấp lỗi Apple GSA -20970 & -29004 (thay đổi từ 25/12/2026): bổ sung đầy đủ bộ header Xcode (X-Apple-Client-App-Name, X-Apple-I-Client-Bundle-Id, X-Apple-I-SRL-NO, capp trong cpd), nâng khóa phiên ani_state_3 và tự thử tới 6 identity sạch/máy chủ khi gặp -29004.\n• Giữ nguyên tự gia hạn 0-VPN & 0-Wi-Fi (Heartbeat Marco/Polo + Classic Lockdown USB mặc định), giới hạn 64 cổng WireGuard, AutoHotspot tùy chọn, miễn phí 100% kèm bảo vệ BLA v3.3.0 Counter-REA & 5 banner Liên Sơn Optical.",
-  "changelogEn": "4AppleTV-S v1.2.7 (Build 15):\n• Urgent Apple GSA -20970 & -29004 sign-in fix (Dec 25, 2026 Apple change): adds X-Apple-Client-App-Name, X-Apple-I-Client-Bundle-Id, X-Apple-I-SRL-NO, and cpd.capp=Xcode, bumps Anisette state key to ani_state_3, and retries up to 6 fresh identities per server on -29004.\n• Preserves 0-VPN & 0-Wi-Fi self-renewal (Marco/Polo Heartbeat + Classic Lockdown USB default), 64-port WireGuard scan, opt-in AutoHotspot, 100% Free Community Edition, BLA v3.3.0 Counter-REA, and 5 Lien Son Optical banners.",
+  "assetSize": 10973939,
+  "releaseDate": "2027-01-02T08:45:34Z",
+  "downloadURL": "https://github.com/hongson117/4AppleTV-S/releases/download/v1.2.8/4AppleTV-S.ipa",
+  "releasePageURL": "https://github.com/hongson117/4AppleTV-S/releases/tag/v1.2.8",
+  "changelog": "4AppleTV-S v1.2.8 (Build 16):\n• Vá khẩn cấp lỗi Apple GSA -20970 (thay đổi từ 01/01/2027 Apple chặn serial C02000000000): đổi X-Apple-I-SRL-NO sang C02000010000, cập nhật header isideload 1.0.4, nâng khóa phiên ani_state_4 và tự làm mới phiên cũ khi gặp -20970.\n• Giữ nguyên tự gia hạn 0-VPN & 0-Wi-Fi (Heartbeat Marco/Polo + Classic Lockdown USB mặc định), giới hạn 64 cổng WireGuard, AutoHotspot tùy chọn, miễn phí 100% kèm bảo vệ BLA v3.3.0 Counter-REA & 5 banner Liên Sơn Optical.",
+  "changelogEn": "4AppleTV-S v1.2.8 (Build 16):\n• Urgent Apple GSA -20970 sign-in fix (Jan 1, 2027 Apple block on C02000000000 serial): rotates X-Apple-I-SRL-NO to C02000010000, aligns headers with isideload 1.0.4, bumps Anisette state key to ani_state_4, and retries once cleanly on stale-state -20970.\n• Preserves 0-VPN & 0-Wi-Fi self-renewal (Marco/Polo Heartbeat + Classic Lockdown USB default), 64-port WireGuard scan, opt-in AutoHotspot, 100% Free Community Edition, BLA v3.3.0 Counter-REA, and 5 Lien Son Optical banners.",
   "mandatory": false,
   "prerelease": false,
-  "sha256": "1748d1c4bd6857c7d50fd6402ebd0f0823641afc45e9be02efd551538a13656b"
+  "sha256": "c852b62ea1ff25b8f99c8b8a6a9cb606fc17b7aebd43fda4c4e6ca3596e5fdde"
 }
